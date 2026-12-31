@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://terpenes.fyi/sitemap.xml
+Sitemap: https://terpene.fyi/sitemap.xml
